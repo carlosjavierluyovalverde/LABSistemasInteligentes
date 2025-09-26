@@ -1,0 +1,10 @@
+Tumbes 1000
+Iquitos 700
+Moyobamba 650
+Trujillo 450        
+Lima 600
+Nazca 550
+Huancayo 400
+PuertoMaldonado 200
+Cuzco 150
+Arequipa 0

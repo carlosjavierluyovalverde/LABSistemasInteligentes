@@ -1,0 +1,14 @@
+Tumbes Trujillo 700
+Tumbes Moyobamba 400
+Tumbes Iquitos 450
+Trujillo Huancayo 300
+Huancayo Arequipa 500
+Moyobamba Huancayo 350
+Huancayo PuertoMaldonado 200
+PuertoMaldonado Arequipa 100
+Iquitos Huancayo 600
+Iquitos Cuzco 500
+Cuzco Arequipa 400
+Lima Nazca 250
+Trujillo Lima 250
+Nazca Arequipa 300

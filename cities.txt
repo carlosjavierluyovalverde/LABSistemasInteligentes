@@ -1,0 +1,10 @@
+Tumbes 708 845
+Trujillo 763 702
+Lima 843 595
+Nazca 938 508
+Arequipa 1080 469
+Cuzco 1061 550
+PuertoMaldonado 1177 579
+Iquitos 1008 835
+Moyobamba 850 776
+Huancayo 929 600
