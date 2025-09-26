@@ -121,7 +121,7 @@ def main():
     gbfs = GBFS(heuristic, graph)
     astar = Astar(heuristic, graph)
 
-    print("🔎 Comparando algoritmos desde Tumbes hasta Arequipa:")
+    print("Comparando algoritmos desde Tumbes hasta Arequipa:")
     print("Greedy (GBFS):", gbfs)
     print("A*           :", astar)
 
